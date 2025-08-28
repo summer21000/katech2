@@ -1,0 +1,19 @@
+# Catkin build artifacts
+build/
+devel/
+logs/
+install/
+
+# ROS bag files
+*.bag
+
+# Catkin workspace marker
+.catkin_workspace
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Swap / system files
+*.swp
+.DS_Store
